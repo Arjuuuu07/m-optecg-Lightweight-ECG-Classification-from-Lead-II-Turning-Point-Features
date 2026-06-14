@@ -90,7 +90,8 @@ Conv1D is a natural fit for this because it learns local patterns across a seque
 2. **Not clinically validated.** Not reviewed by medical professionals. Should not be used for any clinical decision-making.
 3. **Image extraction is dataset-specific.** Strip detection was tuned for this dataset. Other datasets may have different layouts, image sizes, or scan quality where extraction behaves differently.
 4. **Work in progress.** Architecture, feature engineering, and generalisation are all active areas of improvement. Current numbers are a starting point, not a final result.
-5. **Small dataset.** 756 images total is a limited sample. Results on larger or more diverse datasets may differ.
+5. **Small dataset.** 756 images total is a limited sample.
+6. **Post-MI History class excluded**. The dataset contains a Post Myocardial Infarction History class which was not included in classification. Patients with a history of MI may not show clear distinguishable patterns in the Lead II strip alone, making it unreliable to classify using this pipeline. This is an open problem for future work
 ---
 ## Author
 
