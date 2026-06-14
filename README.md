@@ -93,6 +93,8 @@ Conv1D is a natural fit for this because it learns local patterns across a seque
 5. **Small dataset.** 756 images total is a limited sample.
 6. **Post-MI History class excluded**. The dataset contains a Post Myocardial Infarction History class which was not included in classification. Patients with a history of MI may not show clear distinguishable patterns in the Lead II strip alone, making it unreliable to classify using this pipeline. This is an open problem for future work
 ---
+   Dataset: ECG Analysis — https://www.kaggle.com/datasets/evilspirit05/ecg-analysis/data
+-------
 ## Author
 
 Arjun Mahesh
