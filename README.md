@@ -38,7 +38,7 @@ This is the most heterogeneous class — it contains multiple arrhythmia types i
 
 - **PVCs** produce a wide, anomalously tall and deep QRS complex with no preceding P wave bump — a striking height anomaly at one point in the sequence
 - **Atrial fibrillation** produces an absent or fragmented P wave, so the small rise that precedes the R peak in normal beats disappears from the vector
-- **Bradycardia** produces fewer beats in the strip, meaning fewer turning points and more zero-padding at the end of the vector — a learnable signature
+- **Bradycardia** produces fewer beats in the strip, meaning fewer R peak representation in vector
 - **Tachycardia** produces the opposite — the vector fills completely with no padding, indicating a dense fast rhythm
 
 The model does not need to identify which arrhythmia is present. It learns that the height sequence does not match the clean repeating normal template and does not match the characteristic MI pattern — and classifies accordingly. The **0.8667 F1** reflects the genuine difficulty of learning one consistent pattern across diverse arrhythmia types, not a failure of the height-based approach itself.
