@@ -16,7 +16,7 @@ The core idea of m-optecg is different: **read the signal first, classify the si
 
 ## Why Waveform Height Alone Is Sufficient for Classification
 
-A doctor reading an ECG is not measuring time — they are reading shape. The height of the R peak, the depth of the Q wave, the elevation of the ST segment, the presence or absence of a P wave bump. These height-based observations are the primary diagnostic signals in clinical ECG interpretation. This pipeline formalises exactly that intuition.
+A doctor usually read the shapeof a signal. The height of the R peak, the depth of the Q wave, the elevation of the ST segment, the presence or absence of a P wave bump. These height-based observations are the primary diagnostic signals in clinical ECG interpretation. This pipeline formalises exactly that intuition.
 
 ### Normal Sinus Rhythm
 
