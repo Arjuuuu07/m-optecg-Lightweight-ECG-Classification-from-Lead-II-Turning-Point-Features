@@ -6,12 +6,12 @@ m-OptECG classifies 12-lead ECG images as **Normal**, **Abnormal Heartbeat** or 
 
 ## Web app
 
-![m-OptECG web app showing a prediction](screenshots/app.png)
+![m-OptECG web app showing a prediction](screenshot/app.png)
 
 The displayed confidence is the model's softmax output, not a clinical probability.
 
 ```bash
-cd app
+cd ECG-AI-Application-cleaned/ECG-AI-Application
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
